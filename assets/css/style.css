@@ -1,0 +1,97 @@
+body{
+    background:#0f172a;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+    background:#111827;
+}
+
+.hero{
+    padding:100px 0;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.hero p{
+    color:#cbd5e1;
+}
+
+.card-custom{
+    background:#1e293b;
+    border:none;
+    border-radius:15px;
+    color:white;
+    transition:0.3s;
+}
+
+.card-custom:hover{
+    transform:translateY(-5px);
+}
+
+.btn-main{
+    background:#2563eb;
+    border:none;
+}
+
+.btn-main:hover{
+    background:#1d4ed8;
+}
+
+.section-title{
+    margin-bottom:30px;
+}
+
+.placeholder-box{
+    background:#1e293b;
+    color:white;
+    padding:20px;
+    border-radius:12px;
+    border:1px solid #334155;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+    margin-top:20px;
+}
+
+.placeholder-box h4{
+    color:white;
+}
+
+.placeholder-box p,
+.placeholder-box li{
+    color:#cbd5e1;
+}
+
+.placeholder-asistent{
+    background: darkred;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-top: 20px;
+}
+
+.placeholder-pretraga{
+    background: darkslateblue;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-top: 20px;
+}
+
+.placeholder-recenzije{
+    background: darkgoldenrod;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-top: 20px;
+}
