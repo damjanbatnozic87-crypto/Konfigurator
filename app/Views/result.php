@@ -205,5 +205,3 @@ Ovde će AI predlagati nadogradnje i bolji odnos cene i performansi.
 </body>
 
 </html>
-
-// Test Git
